@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" width="800" height="170">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0F6" />
+      <stop offset="50%" stop-color="#FFD6E8" />
+      <stop offset="100%" stop-color="#FFC2DB" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="8" y="8" width="784" height="154" fill="url(#bg)" />
+
+  
+  <rect x="12" y="4" width="776" height="4" fill="#FF8FAB" />
+  <rect x="12" y="162" width="776" height="4" fill="#FF8FAB" />
+  <rect x="4" y="12" width="4" height="146" fill="#FF8FAB" />
+  <rect x="792" y="12" width="4" height="146" fill="#FF8FAB" />
+  <rect x="8" y="8" width="4" height="4" fill="#FF8FAB" />
+  <rect x="788" y="8" width="4" height="4" fill="#FF8FAB" />
+  <rect x="8" y="158" width="4" height="4" fill="#FF8FAB" />
+  <rect x="788" y="158" width="4" height="4" fill="#FF8FAB" />
+
+  
+  <rect x="16" y="12" width="768" height="4" fill="#FFFFFF" opacity="0.85" />
+  <rect x="16" y="154" width="768" height="4" fill="#FFFFFF" opacity="0.85" />
+  <rect x="12" y="16" width="4" height="138" fill="#FFFFFF" opacity="0.85" />
+  <rect x="784" y="16" width="4" height="138" fill="#FFFFFF" opacity="0.85" />
+
+  
+  <g>
+    <rect x="76" y="32" width="4" height="20" fill="#FFFFFF" />
+    <rect x="68" y="40" width="20" height="4" fill="#FFFFFF" />
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" begin="0s" repeatCount="indefinite" />
+  </g>
+  <g>
+    <rect x="136" y="44" width="4" height="12" fill="#FF6B9E" />
+    <rect x="132" y="48" width="12" height="4" fill="#FF6B9E" />
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="1.8s" begin="0.5s" repeatCount="indefinite" />
+  </g>
+  <g>
+    <rect x="100" y="82" width="4" height="4" fill="#FF6B9E" />
+    <rect x="108" y="82" width="4" height="4" fill="#FF6B9E" />
+    <rect x="96" y="86" width="20" height="4" fill="#FF6B9E" />
+    <rect x="100" y="90" width="12" height="4" fill="#FF6B9E" />
+    <rect x="104" y="94" width="4" height="4" fill="#FF6B9E" />
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.6s" begin="0s" repeatCount="indefinite" />
+  </g>
+  <g>
+    <rect x="60" y="114" width="4" height="12" fill="#FFFFFF" />
+    <rect x="56" y="118" width="12" height="4" fill="#FFFFFF" />
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" begin="1.1s" repeatCount="indefinite" />
+  </g>
+  <rect x="150" y="120" width="4" height="4" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.15;1;0.15" dur="1.5s" begin="0.3s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <g>
+    <rect x="720" y="30" width="4" height="20" fill="#FFFFFF" />
+    <rect x="712" y="38" width="20" height="4" fill="#FFFFFF" />
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="0.4s" repeatCount="indefinite" />
+  </g>
+  <g>
+    <rect x="660" y="44" width="4" height="12" fill="#FF6B9E" />
+    <rect x="656" y="48" width="12" height="4" fill="#FF6B9E" />
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="1.9s" begin="1s" repeatCount="indefinite" />
+  </g>
+  <g>
+    <rect x="688" y="82" width="4" height="4" fill="#FF6B9E" />
+    <rect x="696" y="82" width="4" height="4" fill="#FF6B9E" />
+    <rect x="684" y="86" width="20" height="4" fill="#FF6B9E" />
+    <rect x="688" y="90" width="12" height="4" fill="#FF6B9E" />
+    <rect x="692" y="94" width="4" height="4" fill="#FF6B9E" />
+    <animate attributeName="opacity" values="0.65;1;0.65" dur="2.6s" begin="0.8s" repeatCount="indefinite" />
+  </g>
+  <g>
+    <rect x="732" y="114" width="4" height="12" fill="#FFFFFF" />
+    <rect x="728" y="118" width="12" height="4" fill="#FFFFFF" />
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.3s" begin="0.2s" repeatCount="indefinite" />
+  </g>
+  <rect x="642" y="122" width="4" height="4" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.15;1;0.15" dur="1.6s" begin="0.7s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <rect x="236" y="28" width="4" height="4" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.1;1;0.1" dur="1.7s" begin="0.6s" repeatCount="indefinite" />
+  </rect>
+  <rect x="560" y="136" width="4" height="4" fill="#FFFFFF">
+    <animate attributeName="opacity" values="0.1;1;0.1" dur="1.9s" begin="0.9s" repeatCount="indefinite" />
+  </rect>
+
+  
+  <text x="403" y="83" text-anchor="middle" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="38" font-weight="700" letter-spacing="4" fill="#FFFFFF">shane canabo</text>
+  <text x="400" y="80" text-anchor="middle" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="38" font-weight="700" letter-spacing="4" fill="#D64D80">shane canabo</text>
+  <text x="400" y="112" text-anchor="middle" font-family="&#39;Courier New&#39;, Courier, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#A83B65">ui/ux design ♡ frontend ♡ ai prototyping</text>
+</svg>
